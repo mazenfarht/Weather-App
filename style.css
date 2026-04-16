@@ -1,0 +1,110 @@
+/* BODY */
+body {
+  margin: 0;
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+
+  background: linear-gradient(-45deg, #54a442, #115f12, #076209, #000000);
+  background-size: 400% 400%;
+  animation: gradientMove 10s ease infinite;
+
+  font-family: Arial, sans-serif;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* INPUT CONTAINER */
+.container {
+  padding: 20px;
+  background-color: rgba(2, 132, 72, 0.9);
+  width: 90%;
+  max-width: 400px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* INPUT WRAPPER */
+.label {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+/* INPUT */
+.inputCity {
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+
+  outline: none;
+  transition: 0.3s;
+
+  font-size: 16px;
+}
+
+.inputCity:focus {
+  background-color: #e9f5ec;
+  transform: scale(1.02);
+}
+
+/* BUTTON */
+.btn {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+
+  background-color: #0f3d1a;
+  color: white;
+
+  cursor: pointer;
+  transition: 0.3s;
+
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background-color: #146b2a;
+  transform: scale(1.05);
+}
+
+/* WEATHER BOX */
+.containerWeather {
+  width: 90%;
+  max-width: 400px;
+
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.4);
+
+  border-radius: 15px;
+  color: white;
+
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.label-box h3 {
+  margin: 0;
+  font-size: 20px;
+}
